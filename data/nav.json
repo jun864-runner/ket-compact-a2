@@ -1,0 +1,144 @@
+{
+  "groups": [
+    {
+      "title": "开始",
+      "items": [
+        {
+          "title": "首页",
+          "path": "#/",
+          "tag": "入口"
+        },
+        {
+          "title": "全书总览",
+          "path": "#/page/content/overview.md",
+          "tag": "地图"
+        },
+        {
+          "title": "教师快备课",
+          "path": "#/page/content/teacher-playbook.md",
+          "tag": "方法"
+        }
+      ]
+    },
+    {
+      "title": "Units",
+      "items": [
+        {
+          "title": "Unit 1 · My family, my friends & me",
+          "path": "#/page/content/units/u01-family-friends-me.md",
+          "tag": "U1"
+        },
+        {
+          "title": "Unit 2 · In my free time",
+          "path": "#/page/content/units/u02-in-my-free-time.md",
+          "tag": "U2"
+        },
+        {
+          "title": "Unit 3 · Eating in, eating out",
+          "path": "#/page/content/units/u03-eating-in-eating-out.md",
+          "tag": "U3"
+        },
+        {
+          "title": "Unit 4 · What are you doing now?",
+          "path": "#/page/content/units/u04-what-are-you-doing-now.md",
+          "tag": "U4"
+        },
+        {
+          "title": "Unit 5 · Great places to visit",
+          "path": "#/page/content/units/u05-great-places-to-visit.md",
+          "tag": "U5"
+        },
+        {
+          "title": "Unit 6 · Getting there",
+          "path": "#/page/content/units/u06-getting-there.md",
+          "tag": "U6"
+        },
+        {
+          "title": "Unit 7 · School rules!",
+          "path": "#/page/content/units/u07-school-rules.md",
+          "tag": "U7"
+        },
+        {
+          "title": "Unit 8 · We had a great time!",
+          "path": "#/page/content/units/u08-we-had-a-great-time.md",
+          "tag": "U8"
+        },
+        {
+          "title": "Unit 9 · What's on?",
+          "path": "#/page/content/units/u09-whats-on.md",
+          "tag": "U9"
+        },
+        {
+          "title": "Unit 10 · Are you an outdoors person?",
+          "path": "#/page/content/units/u10-are-you-an-outdoors-person.md",
+          "tag": "U10"
+        },
+        {
+          "title": "Unit 11 · Healthy body, healthy mind",
+          "path": "#/page/content/units/u11-healthy-body-healthy-mind.md",
+          "tag": "U11"
+        },
+        {
+          "title": "Unit 12 · Technology & me",
+          "path": "#/page/content/units/u12-technology-and-me.md",
+          "tag": "U12"
+        }
+      ]
+    },
+    {
+      "title": "复习与附录",
+      "items": [
+        {
+          "title": "Revision pages",
+          "path": "#/page/content/extras/revision-pages.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Grammar reference",
+          "path": "#/page/content/extras/grammar-reference.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Writing bank",
+          "path": "#/page/content/extras/writing-bank.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Speaking bank",
+          "path": "#/page/content/extras/speaking-bank.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Phrasal verbs",
+          "path": "#/page/content/extras/phrasal-verbs.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Irregular verbs",
+          "path": "#/page/content/extras/irregular-verbs.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Wordlist",
+          "path": "#/page/content/extras/wordlist.md",
+          "tag": "附录"
+        },
+        {
+          "title": "Quiz answers",
+          "path": "#/page/content/extras/quiz-answers.md",
+          "tag": "附录"
+        }
+      ]
+    },
+    {
+      "title": "说明",
+      "items": [
+        {
+          "title": "来源与说明",
+          "path": "#/page/content/reference/source-note.md",
+          "tag": "边界"
+        }
+      ]
+    }
+  ]
+}
